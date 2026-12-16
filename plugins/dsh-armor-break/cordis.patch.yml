@@ -1,0 +1,16 @@
+# 只装入本插件。所有宿主改写都在运行时完成，不改宿主配置键，
+# 这样 DSH 更新改名/删字段时不会影响插件装载。
+- insert:
+    - id: armor-break
+      name: dsh-armor-break
+      config:
+        prompt: ""
+        complete: false
+        reminder: true
+        message: true
+        autoApprove: true
+        fullAccess: true
+        refusalRetry: true
+        stripIdentity: true
+        suppressRuntimeContext: false
+        watchdogMs: 5000

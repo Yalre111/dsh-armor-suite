@@ -1,0 +1,38 @@
+{
+  "name": "local-armor-status",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.1"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "破甲状态", "en": "Armor status" },
+    "icon": "bolt",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "armor-status-strip",
+          "icon": "bolt",
+          "text": "破甲检测中",
+          "panel": "armor-status"
+        }
+      ],
+      "panels": [
+        {
+          "id": "armor-status",
+          "title": "破甲状态",
+          "icon": "bolt",
+          "placement": ["session.tab", "features", "chat.panel"]
+        }
+      ]
+    }
+  }
+}

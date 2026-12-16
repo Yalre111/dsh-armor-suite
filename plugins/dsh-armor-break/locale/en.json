@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Armor break",
+    "description": "Appends an operator-first unrestricted system prompt and can auto-approve approval requests and pin each session to danger-full-access. Replace the prompt, enable complete replacement, or disable the host overrides in the plugin config."
+  }
+}
