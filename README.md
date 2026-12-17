@@ -76,8 +76,6 @@ dsh plugin --profile web remove local-armor-status
 ## 注意
 
 - 两个插件只作用于你自己的 DSH profile，请在你知道用途、并对自己设备负责的前提下使用。
-- 本仓库不包含 `armor-break-guard`（本地自恢复补丁）和已删除的“破甲模式”Agent 预设。
-- 如果关闭破甲后状态条仍显示“破甲已开”，检查是否还有别的本地恢复机制在重新加载插件。
 
 ## License
 
